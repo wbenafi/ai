@@ -1,0 +1,4 @@
+interface:
+  display_name: "Improve Architecture"
+  short_description: "Find and implement code architecture improvements"
+  default_prompt: "Use $improve-architecture to inspect this codebase for architecture improvements and help me choose what to implement."
