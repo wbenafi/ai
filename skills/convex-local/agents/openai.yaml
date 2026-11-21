@@ -1,0 +1,7 @@
+interface:
+  display_name: "Convex Local"
+  short_description: "Per-worktree self-hosted Convex with a copy of cloud dev data, local S3 and the app"
+  default_prompt: "Use $convex-local to start this worktree's own Convex backend and app so I can test my changes without touching cloud dev."
+
+policy:
+  allow_implicit_invocation: true
