@@ -1,6 +1,7 @@
 ---
 name: improve-architecture
 description: Investigate code architecture and propose senior-level improvements before implementing them. Use when the user asks to improve, review, refactor, clean up, restructure, modularize, de-duplicate, scale, or assess the architecture of specified code, files, modules, services, or an entire codebase. If code is specified, focus on that code; if not, inspect the whole available codebase for architectural improvements.
+disable-model-invocation: true
 ---
 
 # Improve Architecture

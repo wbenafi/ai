@@ -1,0 +1,7 @@
+interface:
+  display_name: "Walter UI Principles"
+  short_description: "Five UI/UX/usability principles to apply when building any interface"
+  default_prompt: "Use $walter-ui-principles to design or build this interface following the five principles."
+
+policy:
+  allow_implicit_invocation: true

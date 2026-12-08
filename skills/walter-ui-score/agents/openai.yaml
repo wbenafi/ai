@@ -1,0 +1,7 @@
+interface:
+  display_name: "Walter UI Score"
+  short_description: "Score an app's UI/UX/usability 1–10 on the five principles, with evidence"
+  default_prompt: "Use $walter-ui-score to walk through this app and score its UI, UX, and usability."
+
+policy:
+  allow_implicit_invocation: true
